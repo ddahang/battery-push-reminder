@@ -1,0 +1,6 @@
+id=battery_sentinel
+name=电量推送提醒守护
+version=v1.1
+versionCode=2
+author=KANG
+description=每分钟检查「电量推送提醒」的前台服务是否还在，被杀就拉起。解决国产 ROM 杀后台导致电量阈值提醒失效的问题。仅守护进程，不改系统任何行为；非 ROOT 设备无需本模块。

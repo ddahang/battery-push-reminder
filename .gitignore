@@ -1,0 +1,24 @@
+# Android / Gradle
+build/
+.gradle/
+local.properties
+*.apk
+*.aab
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# 本机环境与私有内容
+.workbuddy/
+*.md.tmp
+
+# 私有/临时
+Zygisk-Next-*.zip
+ui_*.png
+论坛发布简介.md
+build.bat
